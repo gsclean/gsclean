@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GS Clean Estofados</title>
+<meta name="claude:search" content="Site de uma empresa de higienização de estofados em Goiânia e região, em azul e verde. Tem tabela de preços por categoria (sofás, cadeiras, colchões, automotivo, aeronaves) com fotos, vídeos e comparador antes e depois, estimativa somada e envio do orçamento pelo WhatsApp, além de galeria, vídeos, passo a passo e dúvidas. Landing page de serviço de limpeza de sofá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday local service, confiante e acolhedor
+   IDEA um sofá passando pela higienização: a espuma limpa a sujeira diante dos olhos
+   PICTURE mosaico de fotos reais dos atendimentos, galeria e vídeos do Instagram
+   COLOUR branco, azul profundo do uniforme #0b4fc4, verde do logo #6cc24a, tinta #0c1f3d
+   TYPE Plus Jakarta Sans 800 títulos + Plus Jakarta Sans texto
+   LAYOUT laptop: faixa azul com título acima e comparador largo abaixo; celular: título, comparador, botões */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08152b);--ink:light-dark(#0c1f3d,#e8eefb);--soft:light-dark(#4a5b78,#a9b8d4);--blue:#0b4fc4;--blue2:light-dark(#e9f1ff,#0f2547);--green:#6cc24a;--greenInk:light-dark(#2f7d17,#8fe06b);--card:light-dark(#ffffff,#0e2140);--line:light-dark(#dde6f3,#1f3559)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.btn.wa{background:var(--green);color:#0b2a07}
+.btn.wa:hover{background:#7fd65b}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn svg{width:20px;height:20px;flex:none}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--blue) 92%,#000);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;color:#fff}
+.logo b{color:var(--green)}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:600;opacity:.88}
+.links a:hover{opacity:1;color:var(--green)}
+nav .btn{min-height:42px;padding:0 18px}
+.hero{background:radial-gradient(120% 90% at 80% 0%,#1d6cf0 0%,var(--blue) 45%,#073486 100%);color:#fff;padding-bottom:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:28px}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero h1{font-size:clamp(38px,5.6vw,66px);font-weight:800}
+.hero h1 span{display:block;color:#cfe0ff;font-weight:700;font-size:.5em;letter-spacing:-.01em;margin-top:14px}
+.lead{font-size:17px;color:#e3ecff;max-width:52ch}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.ba{position:relative;border-radius:28px 28px 0 0;overflow:hidden;height:clamp(300px,42vw,500px);background:#dfe9f7;user-select:none;touch-action:pan-y}
+.ba svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ba .dirty{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:#fff;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.ba .knob{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;box-shadow:0 6px 18px rgba(4,28,80,.3)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;top:18px;padding:6px 14px;border-radius:999px;font-weight:700;font-size:14px;pointer-events:none}
+.tag.l{left:18px;background:#5b4a35;color:#fff}
+.tag.r{right:18px;background:var(--green);color:#0b2a07}
+.hint{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:rgba(12,31,61,.78);color:#fff;font-size:13px;padding:6px 14px;border-radius:999px;pointer-events:none;white-space:nowrap}
+.mosaic{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(2,clamp(140px,17vw,220px));gap:12px}
+.mosaic figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#0a2a66}
+.mosaic .m1{grid-row:1/3;border-radius:28px 22px 0 0}
+.mosaic .m4{grid-column:2/4}
+.mosaic .m4 img{object-position:50% 55%}
+.mosaic .m1 img{object-position:40% 50%}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block}
+.mosaic figcaption,.ph span,.vid span{position:absolute;left:10px;bottom:10px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:rgba(6,44,120,.85);color:#fff}
+.mosaic .m1 figcaption{background:var(--green);color:#0b2a07}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ph{position:relative;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#0a2a66;aspect-ratio:4/5;display:block;width:100%}
+.ph img,.vid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.ph:hover img,.vid:hover img{transform:scale(1.05)}
+.vids-band{background:linear-gradient(160deg,#062c78,var(--blue));color:#fff}
+.vids-band .sec-head p{color:#cfdcf7}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.vid{position:relative;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:pointer;aspect-ratio:9/14;background:#0a2a66;display:block;width:100%;color:#fff;text-align:left;font:inherit}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(3,18,50,.85))}
+.vid .play{position:absolute;top:50%;left:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--green);color:#0b2a07;display:grid;place-items:center;z-index:1;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .2s}
+.vid:hover .play{transform:scale(1.1)}
+.vid b{position:absolute;left:14px;right:14px;bottom:14px;z-index:1;font-size:16px;line-height:1.25}
+.vid span{top:12px;bottom:auto;left:12px;z-index:1}
+.more{display:inline-flex;margin-top:22px}
+dialog{border:0;padding:0;background:transparent;width:min(92vw,460px);max-height:94vh}
+dialog::backdrop{background:rgba(3,14,40,.88)}
+.lb{display:grid;gap:10px}
+.lb img{width:100%;border-radius:18px;display:block}
+.lb video{width:100%;max-height:78vh;border-radius:18px;background:#000;display:block}
+.lb iframe{width:100%;height:min(78vh,720px);border:0;border-radius:18px;background:#fff}
+.lb .row{display:flex;gap:8px}
+.lb .row>*{flex:1;min-height:48px;border-radius:999px;border:0;font:inherit;font-weight:700;cursor:pointer;display:grid;place-items:center;text-decoration:none}
+.lb .row a{background:var(--green);color:#0b2a07}
+.lb .row button{background:#fff;color:#0c1f3d}
+.lb .row .nav{flex:0 0 48px;font-size:24px}
+@media(max-width:980px){.gal,.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mosaic{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:200px 140px 140px}.mosaic .m1{grid-row:1;grid-column:1/3;border-radius:20px}.mosaic .m4{grid-column:1/3}}
+.cat-band{background:var(--blue2)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:thin}
+.tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px}
+.tabs button[aria-selected=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.tabs button small{font-size:13px;opacity:.7;font-weight:600}
+.catp{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.cmedia{display:grid;gap:10px;position:sticky;top:84px}
+.cmain{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:#0a2a66;max-height:620px;width:100%}
+.cmain video,.cmain img{width:100%;height:100%;object-fit:cover;display:block}
+.cmain figcaption{position:absolute;left:12px;bottom:12px;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:rgba(6,44,120,.85);color:#fff}
+.cthumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cthumbs button{position:relative;border:2px solid transparent;padding:0;border-radius:14px;overflow:hidden;aspect-ratio:1;cursor:pointer;background:#0a2a66}
+.cthumbs button[aria-pressed=true]{border-color:var(--green)}
+.cthumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.cthumbs i{position:absolute;inset:auto 6px 6px auto;width:26px;height:26px;border-radius:50%;background:var(--green);color:#0b2a07;display:grid;place-items:center}
+.cmp{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4;max-height:620px;width:100%;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .bef{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.cmp .ln{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:#fff;pointer-events:none}
+.cmp .ln::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff;color:var(--blue);font-weight:800;display:grid;place-items:center;box-shadow:0 6px 18px rgba(4,28,80,.3)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .t{position:absolute;top:12px;padding:5px 12px;border-radius:999px;font-weight:700;font-size:13px;pointer-events:none}
+.cmp .t.a{left:12px;background:#5b4a35;color:#fff}.cmp .t.d{right:12px;background:var(--green);color:#0b2a07}
+.cicon{border-radius:24px;aspect-ratio:4/3;background:linear-gradient(160deg,var(--blue),#062c78);color:#fff;display:grid;place-items:center;align-content:center;gap:12px;padding:24px;text-align:center}
+.cicon svg{width:96px;height:96px;color:var(--green)}
+.cicon p{color:#dbe6ff;max-width:30ch}
+.plist{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:8px 18px}
+.plist h3{padding:14px 0 6px}
+.plist p.d{color:var(--soft);font-size:15px;padding-bottom:6px}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.prow b{font-weight:700;display:block;line-height:1.3}
+.prow small{display:block;color:var(--soft);font-size:13px}
+.prow .pr{font-weight:800;color:var(--blue);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+:root[data-theme=dark] .prow .pr{color:#8fb6ff}
+.prow .pr small{display:inline;font-weight:600;color:var(--soft);font-size:13px}
+.prow.on{background:color-mix(in srgb,var(--green) 10%,transparent);margin-inline:-18px;padding-inline:18px}
+.prow .seen{display:inline-flex;align-items:center;gap:4px;margin-top:4px;border:0;background:none;padding:0;color:var(--greenInk);font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:24px}
+.cbar{position:sticky;bottom:12px;margin-right:72px;z-index:15;margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--bg);border-radius:20px;padding:12px 12px 12px 20px;box-shadow:0 10px 30px rgba(4,20,60,.3)}
+.cbar b{display:block;font-size:16px}
+.cbar span{font-size:14px;opacity:.8}
+.sumbox{background:var(--blue2);border-radius:14px;padding:12px 14px;font-size:15px;display:grid;gap:4px}
+.sumbox .tot{font-weight:800;font-size:17px}
+.sumbox a{color:var(--blue);font-weight:700}
+:root[data-theme=dark] .sumbox a{color:#8fb6ff}
+@media(max-width:860px){.catp{grid-template-columns:minmax(0,1fr)}.cmedia{position:static}.cmain,.cmp{aspect-ratio:4/3}.cicon{aspect-ratio:auto}}
+@media(max-width:600px){.prow{grid-template-columns:minmax(0,1fr) auto;row-gap:6px}.prow .qty{grid-column:2}.prow .pr{grid-column:2;grid-row:1}.prow>div:first-child{grid-row:1/3}}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
+.sec-head p{color:var(--soft);font-size:17px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:12px;align-content:start;transition:transform .2s,border-color .2s}
+.svc:hover{transform:translateY(-4px);border-color:var(--green)}
+.ico{width:58px;height:58px;border-radius:16px;background:var(--blue2);display:grid;place-items:center}
+.ico svg{width:34px;height:34px}
+.svc p{color:var(--soft)}
+.steps-band{background:var(--blue2)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
+.step{position:relative;padding-top:64px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:20px;display:grid;place-items:center}
+.step::after{content:"";position:absolute;top:23px;left:58px;right:-8px;height:2px;background:repeating-linear-gradient(90deg,var(--blue) 0 8px,transparent 8px 14px);opacity:.4}
+.step:last-child::after{display:none}
+.step p{color:var(--soft);font-size:15px;margin-top:6px}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.why ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+.why li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start}
+.why li i{width:40px;height:40px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:#0b2a07}
+.why li span{color:var(--soft);display:block;font-size:15px}
+.bigstat{background:var(--blue);color:#fff;border-radius:28px;padding:clamp(24px,4vw,44px);display:grid;gap:22px;position:relative;overflow:hidden}
+.bigstat .n{font-size:clamp(44px,6vw,64px);font-weight:800;line-height:1}
+.bigstat .n small{display:block;font-size:16px;font-weight:600;color:#cfe0ff;margin-top:6px}
+.bigstat .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;display:grid;gap:16px}
+.q blockquote{margin:0;font-size:18px;font-weight:500}
+.q cite{font-style:normal;font-weight:700;color:var(--greenInk)}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.faq{display:grid;gap:12px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0 22px}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--blue);transition:transform .2s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding-bottom:20px;color:var(--soft)}
+.quote-band{background:linear-gradient(160deg,var(--blue),#073486);color:#fff}
+.qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.qgrid .lead{margin-top:16px}
+form{background:var(--bg);color:var(--ink);border-radius:26px;padding:clamp(20px,3vw,34px);display:grid;gap:18px}
+label{font-weight:700;font-size:15px;display:block;margin-bottom:8px}
+input[type=text],select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.item{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:8px 8px 8px 14px;min-height:52px;background:var(--card)}
+.item.on{border-color:var(--green);background:color-mix(in srgb,var(--green) 12%,var(--card))}
+.item span{font-weight:600;font-size:15px}
+.qty{display:flex;align-items:center;gap:4px;flex:none}
+.qty button{width:36px;height:36px;border-radius:10px;border:0;background:var(--blue2);color:var(--ink);font:inherit;font-size:20px;font-weight:700;cursor:pointer}
+.qty output{width:22px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+.preview{background:var(--blue2);border-radius:14px;padding:14px;font-size:14px;white-space:pre-wrap;color:var(--soft);max-height:160px;overflow:auto}
+.err{color:#d43a2f;font-weight:600;font-size:14px;min-height:1em}
+footer{background:#061a3d;color:#c9d6ef}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+footer a{display:block;text-decoration:none;padding:4px 0}
+footer a:hover{color:var(--green)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
+.float:hover{transform:scale(1.08)}
+.float svg{width:32px;height:32px}
+.bub{animation:rise 6s linear infinite;opacity:0}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-220px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.bub{animation:none;opacity:.7}html{scroll-behavior:auto}.btn,.svc{transition:none}}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.step::after{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.links{display:none}.top,.sec-head,.why,.qgrid{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}footer .wrap>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){.grid,.quotes,.items,.two,.steps{grid-template-columns:minmax(0,1fr)}.ba{border-radius:20px 20px 0 0}.hint{font-size:12px}nav .btn span{display:none}nav .btn{padding:0 14px}.bigstat .row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol>
+    <symbol id="sofaShape" viewBox="0 0 800 420">
+      <ellipse cx="400" cy="392" rx="330" ry="18" fill="#000" opacity=".12"/>
+      <rect x="120" y="345" width="22" height="42" rx="6" fill="#3d3328"/>
+      <rect x="658" y="345" width="22" height="42" rx="6" fill="#3d3328"/>
+      <path d="M140 110 Q140 70 185 70 H615 Q660 70 660 110 V250 H140 Z" fill="var(--sofa)"/>
+      <path d="M140 110 Q140 70 185 70 H615 Q660 70 660 110 V130 H140 Z" fill="#fff" opacity=".14"/>
+      <rect x="175" y="105" width="215" height="150" rx="26" fill="var(--sofa2)"/>
+      <rect x="410" y="105" width="215" height="150" rx="26" fill="var(--sofa2)"/>
+      <rect x="175" y="105" width="215" height="24" rx="12" fill="#fff" opacity=".12"/>
+      <rect x="410" y="105" width="215" height="24" rx="12" fill="#fff" opacity=".12"/>
+      <rect x="130" y="235" width="540" height="115" rx="26" fill="var(--sofa)"/>
+      <rect x="160" y="230" width="235" height="60" rx="20" fill="var(--sofa2)"/>
+      <rect x="405" y="230" width="235" height="60" rx="20" fill="var(--sofa2)"/>
+      <rect x="160" y="230" width="235" height="14" rx="7" fill="#fff" opacity=".15"/>
+      <rect x="405" y="230" width="235" height="14" rx="7" fill="#fff" opacity=".15"/>
+      <rect x="70" y="150" width="95" height="200" rx="40" fill="var(--sofa)"/>
+      <rect x="635" y="150" width="95" height="200" rx="40" fill="var(--sofa)"/>
+      <rect x="78" y="155" width="80" height="26" rx="13" fill="#fff" opacity=".16"/>
+      <rect x="643" y="155" width="80" height="26" rx="13" fill="#fff" opacity=".16"/>
+      <rect x="135" y="320" width="530" height="30" rx="14" fill="#000" opacity=".1"/>
+      <rect x="455" y="150" width="120" height="85" rx="22" fill="var(--pil)" transform="rotate(-8 515 190)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6cc24a"/><path d="M9 25v-6a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v6z" fill="#0b2a07"/><rect x="7" y="22" width="26" height="7" rx="3" fill="#0b2a07"/><circle cx="29" cy="10" r="3" fill="#fff"/><circle cx="24" cy="7" r="1.8" fill="#fff"/></svg><span>GS <b>Clean</b></span></a>
+    <div class="links">
+      <a href="#servicos">Serviços</a><a href="#catalogo">Preços</a><a href="#galeria">Galeria</a><a href="#videos">Vídeos</a><a href="#como">Como funciona</a><a href="#diferenciais">Diferenciais</a><a href="#depoimentos">Depoimentos</a><a href="#duvidas">Dúvidas</a>
+    </div>
+    <a class="btn wa" href="#orcamento"><svg><use href="#wa"/></svg><span>Orçamento</span></a>
+  </div>
+</nav>
+
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Seu sofá limpo de verdade, sem sair de casa.<span>Higienização premium de estofados em Goiânia e região</span></h1>
+      </div>
+      <div>
+        <p class="lead">Tiramos a sujeira, os ácaros e os odores que ficam escondidos nas fibras de sofás, poltronas e colchões. Vamos até você, com equipamento profissional e produtos próprios para cada tecido.</p>
+        <div class="ctas">
+          <a class="btn wa" href="#orcamento"><svg><use href="#wa"/></svg>Pedir orçamento</a>
+          <a class="btn ghost" href="#catalogo">Ver tabela de preços</a>
+        </div>
+        <div class="chips"><span class="chip">Sofás</span><span class="chip">Poltronas</span><span class="chip">Colchões</span><span class="chip">Impermeabilização</span><span class="chip">Vidros</span></div>
+      </div>
+    </div>
+
+    <div class="mosaic">
+      <figure class="m1"><img src="assets/img/catalogo/equipe-sofa.webp" alt="Profissional da GS Clean higienizando um sofá na casa do cliente"><figcaption>Atendimento no seu endereço</figcaption></figure>
+      <figure class="m2"><img src="assets/img/catalogo/sofa-limpeza.webp" alt="Sofá bege com metade já higienizada"><figcaption>Antes e depois</figcaption></figure>
+      <figure class="m3"><img src="assets/img/catalogo/cadeira-produtos.webp" alt="Cadeira estofada branca com os produtos de limpeza"><figcaption>Cadeiras</figcaption></figure>
+      <figure class="m4"><img src="assets/img/catalogo/equipamento-sala.webp" alt="Extratora e equipamentos montados na sala do cliente"><figcaption>Equipamento profissional</figcaption></figure>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>O que a gente limpa</h2>
+      <p>Cada tecido pede um cuidado. Avaliamos o material antes de começar e usamos o produto e o método certos para ele.</p>
+    </div>
+    <div class="grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<section class="band" id="galeria">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Galeria de serviços</h2>
+      <p>Fotos reais dos nossos atendimentos em Goiânia e região. Toque em uma foto para ampliar.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="band cat-band" id="catalogo">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Tabela de preços</h2>
+      <p>Valores de referência por peça. O preço varia conforme o tamanho, o tecido e o estado do estofado, e o valor final é confirmado no orçamento. Marque o que precisa e veja a estimativa na hora.</p>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Categorias"></div>
+    <div class="catp" id="catp"></div>
+    <div class="cbar" id="cbar">
+      <div><b id="cCount">Nenhum item marcado</b><span id="cSum">Toque no + para montar seu orçamento</span></div>
+      <a class="btn wa" href="#orcamento"><svg><use href="#wa"/></svg>Continuar orçamento</a>
+    </div>
+  </div>
+</section>
+
+<section class="band vids-band" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Veja o serviço acontecendo</h2>
+      <p>Vídeos reais dos nossos atendimentos: extração, remoção de manchas e impermeabilização. Toque para assistir.</p>
+    </div>
+    <div class="vids" id="vids"></div>
+    <a class="btn ghost more" href="https://www.instagram.com/clean__estofadoss/reels/" target="_blank" rel="noopener">Ver todos os vídeos no Instagram</a>
+  </div>
+</section>
+
+<section class="band steps-band" id="como">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Como funciona a higienização</h2>
+      <p>Do primeiro contato até depois do serviço, você sabe exatamente o que vai acontecer.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Orçamento</h3><p>Você manda fotos e medidas pelo WhatsApp e recebe o valor e o horário.</p></div>
+      <div class="step"><h3>Avaliação</h3><p>No local, conferimos o tecido, as manchas e a melhor forma de tratar.</p></div>
+      <div class="step"><h3>Limpeza profunda</h3><p>Aspiração, aplicação de produto e escovação para soltar a sujeira das fibras.</p></div>
+      <div class="step"><h3>Extração</h3><p>A extratora puxa a água com a sujeira. Você vê a cor da água na hora.</p></div>
+      <div class="step"><h3>Pós-venda</h3><p>Orientações de secagem e cuidados, e acompanhamento depois do serviço.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="diferenciais">
+  <div class="wrap why">
+    <div>
+      <h2>Por que escolher a GS Clean</h2>
+      <ul>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><div><b>Atendimento no seu endereço</b><span>Vamos até você em Goiânia e região. Nada de levar o sofá para lugar nenhum.</span></div></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 12l5 5L20 6"/></svg></i><div><b>Equipe treinada</b><span>Profissionais capacitados para cada tipo de tecido, pontuais e cuidadosos com a sua casa.</span></div></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></i><div><b>Acabamento premium</b><span>Higienização completa, e impermeabilização para proteger o estofado depois.</span></div></li>
+        <li><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></i><div><b>Pós-venda de verdade</b><span>A gente continua disponível depois do serviço para tirar dúvidas.</span></div></li>
+      </ul>
+    </div>
+    <div class="bigstat">
+      <svg viewBox="0 0 200 120" style="position:absolute;right:-20px;top:-20px;width:220px;opacity:.18" aria-hidden="true"><circle cx="150" cy="40" r="38" fill="#fff"/><circle cx="90" cy="20" r="18" fill="#fff"/><circle cx="110" cy="85" r="24" fill="#fff"/></svg>
+      <p style="font-size:20px;font-weight:700;max-width:22ch;position:relative">A sujeira que não aparece é a que mais incomoda: ácaros, suor, poeira e odores.</p>
+      <div class="row">
+        <div class="n">Goiânia<small>e região metropolitana</small></div>
+        <div class="n">1.200+<small>seguidores no Instagram</small></div>
+      </div>
+      <a class="btn wa" href="#orcamento" style="justify-self:start"><svg><use href="#wa"/></svg>Agendar minha limpeza</a>
+    </div>
+  </div>
+</section>
+
+<section class="band steps-band" id="depoimentos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Quem já limpou, recomenda</h2>
+      <p>Clientes que contaram no Instagram como foi a experiência com a GS Clean.</p>
+    </div>
+    <div class="quotes">
+      <figure class="q" style="margin:0">
+        <blockquote>“Atendimento excelente, profissionais pontuais, organizados, cuidadosos e um serviço feito com muito capricho.”</blockquote>
+        <cite>@joicedocarmooficial, no Instagram</cite>
+      </figure>
+      <figure class="q" style="margin:0">
+        <blockquote>“Obrigada @clean__estofadoss pelo ótimo trabalho!”</blockquote>
+        <cite>@docelardagih_, no Instagram</cite>
+      </figure>
+    </div>
+    <p class="note">Veja mais feedbacks e vídeos de antes e depois nos destaques do <a href="https://www.instagram.com/clean__estofadoss/">@clean__estofadoss</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="duvidas">
+  <div class="wrap">
+    <div class="sec-head"><h2>Dúvidas frequentes</h2><p>Não achou sua resposta? Chama no WhatsApp que a gente explica.</p></div>
+    <div class="faq">
+      <details><summary>Quanto custa a higienização?</summary><p>O valor depende do tamanho, do tecido e do estado do estofado. Mande fotos pelo WhatsApp e você recebe o orçamento sem compromisso.</p></details>
+      <details><summary>Quanto tempo leva para secar?</summary><p>Depende do tecido, da ventilação e do clima do dia. Ao final do serviço passamos as orientações para secar mais rápido e o tempo estimado para o seu caso.</p></details>
+      <details><summary>Vocês atendem na minha cidade?</summary><p>Atendemos Goiânia e região. Informe seu bairro ou cidade no pedido de orçamento para confirmarmos.</p></details>
+      <details><summary>O que é a impermeabilização?</summary><p>É uma proteção aplicada depois da limpeza que ajuda a evitar que líquidos penetrem no tecido, facilitando limpar respingos do dia a dia.</p></details>
+      <details><summary>Preciso preparar algo antes?</summary><p>Basta deixar o acesso ao estofado livre e um ponto de energia por perto. O resto é com a gente.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band quote-band" id="orcamento">
+  <div class="wrap qgrid">
+    <div>
+      <h2>Monte seu orçamento em 1 minuto</h2>
+      <p class="lead">Os itens que você marcou na tabela de preços já aparecem aqui. Complete seus dados e envie pelo WhatsApp: a resposta vem com o valor final e os horários disponíveis.</p>
+      <div class="ctas"><a class="btn ghost" href="https://wa.me/message/T3OWSFD53VO7B1"><svg><use href="#wa"/></svg>Prefiro só conversar</a></div>
+    </div>
+    <form id="form" novalidate>
+      <div>
+        <label>O que vamos limpar?</label>
+        <div class="sumbox" id="items"></div>
+      </div>
+      <div class="two">
+        <div><label for="nome">Seu nome</label><input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></div>
+        <div><label for="bairro">Bairro ou cidade</label><input type="text" id="bairro" placeholder="Ex.: Setor Bueno, Goiânia"></div>
+      </div>
+      <div class="two">
+        <div><label for="periodo">Melhor período</label><select id="periodo"><option>Qualquer horário</option><option>Manhã</option><option>Tarde</option><option>Sábado</option></select></div>
+        <div><label for="obs">Observações</label><input type="text" id="obs" placeholder="Manchas, pet, odor..."></div>
+      </div>
+      <div><label>Mensagem que será enviada</label><div class="preview" id="prev"></div></div>
+      <p class="err" id="err" role="status"></p>
+      <button class="btn wa" type="submit" style="justify-self:start"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
+      <a id="waOut" href="#" hidden>Abrir WhatsApp</a>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#inicio" style="margin-bottom:12px"><span>GS <b>Clean</b></span></a>
+      <p>Higienização premium de estofados e vidros.<br>Sofás, poltronas, colchões e impermeabilização.<br>Goiânia &amp; região.</p>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <a href="https://wa.me/5562993069041">WhatsApp (62) 99306-9041</a>
+      <a href="https://wa.me/message/T3OWSFD53VO7B1">Faça seu orçamento</a>
+      <a href="/link-na-bio.html">Link na bio</a>
+    </div>
+    <div>
+      <h3>Redes</h3>
+      <a href="https://www.instagram.com/clean__estofadoss/">Instagram @clean__estofadoss</a>
+      <a href="https://www.facebook.com/1077027275491273">Facebook Clean higienização de estofados</a>
+    </div>
+  </div>
+  <div class="wrap copy">© 2026 GS Clean · Higienização de Estofados</div>
+</footer>
+
+<a class="float" href="https://wa.me/message/T3OWSFD53VO7B1" aria-label="Falar no WhatsApp"><svg style="color:#fff"><use href="#wa"/></svg></a>
+
+<dialog id="dlg" aria-label="Mídia ampliada">
+  <div class="lb">
+    <div id="dBody"></div>
+    <div class="row">
+      <button class="nav" id="dPrev" aria-label="Anterior">‹</button>
+      <a id="dLink" href="https://www.instagram.com/clean__estofadoss/" target="_blank" rel="noopener">Ver no Instagram</a>
+      <button id="dClose">Fechar</button>
+      <button class="nav" id="dNext" aria-label="Próximo">›</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+const PHONE = "5562993069041";
+const svcs = [
+  ["Sofás", "Retráteis, reclináveis, de canto e tradicionais. Limpeza profunda de assento, encosto e almofadas.", '<path d="M5 22v-7a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v7" fill="none" stroke="#0b4fc4" stroke-width="2.4"/><rect x="2" y="18" width="30" height="8" rx="3" fill="#0b4fc4"/><path d="M7 26v3M27 26v3" stroke="#0b4fc4" stroke-width="2.4"/>'],
+  ["Poltronas e cadeiras", "Poltronas, puffs e cadeiras estofadas de jantar ou escritório.", '<path d="M9 18V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v9" fill="none" stroke="#0b4fc4" stroke-width="2.4"/><rect x="6" y="16" width="22" height="8" rx="3" fill="#0b4fc4"/><path d="M9 24v5M25 24v5" stroke="#0b4fc4" stroke-width="2.4"/>'],
+  ["Colchões", "Remoção de ácaros, suor e odores para um sono mais saudável.", '<rect x="3" y="12" width="28" height="12" rx="4" fill="#0b4fc4"/><path d="M8 16h4M15 16h4M22 16h4M8 20h4M15 20h4M22 20h4" stroke="#fff" stroke-width="2"/>'],
+  ["Impermeabilização", "Proteção aplicada depois da limpeza para o tecido resistir a respingos.", '<path d="M17 4c5 6 8 10 8 14a8 8 0 0 1-16 0c0-4 3-8 8-14z" fill="#0b4fc4"/><path d="M13 19a4 4 0 0 0 4 4" stroke="#fff" stroke-width="2" fill="none"/>'],
+  ["Remoção de manchas e odores", "Tratamento de manchas do dia a dia, xixi de pet e cheiro de guardado.", '<circle cx="15" cy="15" r="9" fill="none" stroke="#0b4fc4" stroke-width="2.4"/><path d="M22 22l7 7" stroke="#0b4fc4" stroke-width="3" stroke-linecap="round"/><circle cx="15" cy="15" r="4" fill="#6cc24a"/>'],
+  ["Limpeza de vidros", "Vidros e janelas sem marcas, para completar a casa limpa.", '<rect x="5" y="4" width="24" height="26" rx="2" fill="none" stroke="#0b4fc4" stroke-width="2.4"/><path d="M17 4v26M5 17h24" stroke="#0b4fc4" stroke-width="2.4"/><path d="M9 12l4-4M21 26l4-4" stroke="#6cc24a" stroke-width="2.4" stroke-linecap="round"/>']
+];
+document.getElementById("svcGrid").innerHTML = svcs.map(s => `<article class="svc"><div class="ico"><svg viewBox="0 0 34 34">${s[2]}</svg></div><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join("");
+
+
+const IG = "https://www.instagram.com/clean__estofadoss/reel/";
+const PROF = "https://www.instagram.com/clean__estofadoss/";
+const IM = "assets/img/catalogo/", VD = "assets/video/";
+const photos = [
+  [IM+"equipe-sofa.webp","Sofá na casa do cliente",""],[IM+"sofa-limpeza.webp","Antes e depois",""],[IM+"colchao-depois.webp","Colchão higienizado",""],[IM+"carpete-escritorio.webp","Carpete corporativo",""],
+  ["assets/img/g4.webp","Poltrona","DfRiyAWMnXi"],["assets/img/g6.webp","Extração","DfDdTMEM4ke"],["assets/img/g3.webp","Impermeabilização","DfVo3uPsl7T"],["assets/img/g5.webp","Cadeira estofada","DfQt6K0sv78"],
+  ["assets/img/g2.webp","Carpete","DfWDIbTMynp"],["assets/img/g7.webp","Tapete","DfA7H9ws8tw"],["assets/img/g0.webp","Sofá","Dgq9lmpstks"],["assets/img/g1.webp","Equipamento","Dfm4-c3s-90"]
+];
+const videos = [
+  [VD+"sofa-extracao.webp","A extratora puxando a sujeira do sofá","",VD+"sofa-extracao.mp4"],
+  [VD+"remocao-mancha.webp","Mancha de líquido saindo na hora","",VD+"remocao-mancha.mp4"],
+  [VD+"impermeabilizacao-agua.webp","Impermeabilizado: a água não entra","",VD+"impermeabilizacao-agua.mp4"],
+  [VD+"carpete-extracao.webp","Carpete do escritório renovado","",VD+"carpete-extracao.mp4"]
+];
+const playIc = '<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+document.getElementById("gal").innerHTML = photos.map((p, i) => `<button class="ph" data-i="${i}" aria-label="Ampliar foto: ${p[1]}"><img src="${p[0]}" alt="${p[1]} higienizado pela GS Clean" loading="lazy"><span>${p[1]}</span></button>`).join("");
+document.getElementById("vids").innerHTML = videos.map((v, i) => `<button class="vid" data-v="${i}" aria-label="Assistir: ${v[1]}"><img src="${v[0]}" alt="" loading="lazy"><span>Vídeo</span><i class="play">${playIc}</i><b>${v[1]}</b></button>`).join("");
+const dlg = document.getElementById("dlg"), dBody = document.getElementById("dBody"), dLink = document.getElementById("dLink");
+let mode = "p", cur = 0;
+const xtra = [];
+const show = (m, i) => {
+  mode = m; const list = m === "p" ? photos : m === "x" ? xtra : videos; cur = (i + list.length) % list.length; const it = list[cur];
+  dLink.href = it[2] ? IG + it[2] + "/" : PROF;
+  dBody.innerHTML = m !== "v" ? `<img src="${it[0]}" alt="${it[1]}">` : it[3] ? `<video src="${it[3]}" poster="${it[0]}" controls autoplay muted loop playsinline aria-label="${it[1]}"></video>` : `<iframe src="https://www.instagram.com/reel/${it[2]}/embed/" title="${it[1]}" allowfullscreen loading="lazy"></iframe>`;
+  if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); } }
+};
+document.getElementById("gal").addEventListener("click", e => { const b = e.target.closest(".ph"); if (b) show("p", +b.dataset.i); });
+document.getElementById("vids").addEventListener("click", e => { const b = e.target.closest(".vid"); if (b) show("v", +b.dataset.v); });
+document.getElementById("dPrev").onclick = () => show(mode, cur - 1);
+document.getElementById("dNext").onclick = () => show(mode, cur + 1);
+document.getElementById("dClose").onclick = () => dlg.close();
+dlg.addEventListener("close", () => { dBody.innerHTML = ""; });
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener("keydown", e => { if (e.key === "ArrowLeft") show(mode, cur - 1); if (e.key === "ArrowRight") show(mode, cur + 1); });
+
+const ICS = {
+  sofa:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 15v-4a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v4"/><path d="M3 16a2.5 2.5 0 0 1 5 0v3h16v-3a2.5 2.5 0 0 1 5 0v8H3z"/><path d="M7 24v3M25 24v3"/></svg>',
+  car:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 20v-4l3-6a3 3 0 0 1 2.7-2h12.6a3 3 0 0 1 2.7 2l3 6v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 16h24"/><circle cx="9" cy="22" r="3"/><circle cx="23" cy="22" r="3"/></svg>',
+  plane:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M14 4h4v9l10 5v3l-10-2.5V25l3 2v2l-5-1-5 1v-2l3-2v-6.5L4 21v-3l10-5z"/></svg>'
+};
+const CAT = [
+  { id:"sofas", nome:"Sofás", desc:"Assento, encosto, braços e almofadas.",
+    media:[["v","sofa-retratil","Sofá retrátil higienizado"],["i","sofa-limpeza","Antes e depois no assento"],["v","sofa-extracao","Extração da sujeira"]],
+    itens:[["Sofá 2 lugares","peça única",120,140,"sofa-limpeza"],["Sofá 3 lugares","peça única",140,160,"sofa-limpeza"],["Conjunto 2 + 3 lugares","",170,200,"sofa-limpeza"],["Conjunto 3 + 4 lugares","",220,260,"sofa-limpeza"],["Sofá retrátil 2 lugares","",230,300,"sofa-retratil"],["Sofá retrátil 3 lugares","",300,380,"sofa-retratil"],["Sofá retrátil 4 lugares","",380,480,"sofa-retratil"]] },
+  { id:"cadeiras", nome:"Cadeiras, poltronas e puffs", desc:"Cadeiras de jantar, poltronas e puffs de todos os tamanhos.",
+    media:[["v","cadeiras-protegidas","Cadeiras protegidas durante a limpeza"],["i","cadeira-produtos","Cadeira estofada"],["v","puff-impermeabilizado","Puff impermeabilizado"]],
+    itens:[["Cadeira, só assento","",18,30,"cadeira-produtos"],["Cadeira, assento e encosto","",30,40,"cadeiras-protegidas"],["Poltrona","cada",50,80,""],["Poltrona do papai","",100,150,""],["Puff pequeno","",25,35,"puff-impermeabilizado"],["Puff médio","",40,50,"puff-impermeabilizado"]] },
+  { id:"quarto", nome:"Colchões e quarto", desc:"Colchões de todos os tamanhos, baú, recamier e cabeceiras.",
+    cmp:["colchao-antes","colchao-depois"],
+    itens:[["Colchão solteiro","",110,140,"colchao-depois"],["Colchão solteiro king","",120,150,"colchao-depois"],["Colchão viúva","",140,160,"colchao-depois"],["Colchão casal","",180,220,"colchao-depois"],["Colchão queen","",200,230,"colchao-depois"],["Colchão king","",220,250,"colchao-depois"],["Colchão super king","",250,270,"colchao-depois"],["Baú de pé de cama casal","",150,180,""],["Recamier","",140,160,""],["Cabeceira de cama","",130,160,""],["Painel de cabeceira até o teto","fixo na parede",300,380,""]] },
+  { id:"auto", nome:"Automotivo", desc:"Higienização do interior do carro no seu endereço.", icon:"car",
+    itens:[["Bancos do carro","",160,180,""],["Teto do carro","",90,130,""],["Forro de porta","",80,110,""],["Interior completo","",270,350,""],["Limpeza e hidratação de couro","",220,300,""]] },
+  { id:"aero", nome:"Aeronaves", desc:"Poltronas de tecido de aeronaves.", icon:"plane",
+    itens:[["Poltrona de tecido de avião","cada, com valor mínimo por serviço",80,120,""]] }
+];
+const brl = n => "R$ " + n.toLocaleString("pt-BR");
+const ALL = []; CAT.forEach(c => c.itens.forEach(it => ALL.push({c, nome:it[0], obs:it[1], min:it[2], max:it[3], img:it[4], q:0})));
+let tab = 0, mi = 0;
+const tabsEl = document.getElementById("tabs"), catp = document.getElementById("catp");
+const mediaHTML = c => {
+  if (c.cmp) return `<div class="cmp" id="cmp" style="--x:50%"><img src="${IM+c.cmp[1]}.webp" alt="Colchão depois da higienização"><img class="bef" src="${IM+c.cmp[0]}.webp" alt="Colchão antes da higienização"><span class="ln"></span><span class="t a">Antes</span><span class="t d">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do colchão"></div>`;
+  if (!c.media) return `<div class="cicon">${ICS[c.icon]}<h3>${c.nome}</h3><p>${c.desc} Peça fotos de trabalhos anteriores pelo WhatsApp.</p></div>`;
+  const m = c.media[mi];
+  const big = m[0] === "v" ? `<video src="${VD+m[1]}.mp4" poster="${VD+m[1]}.webp" autoplay muted loop playsinline aria-label="${m[2]}"></video>` : `<img src="${IM+m[1]}.webp" alt="${m[2]}">`;
+  return `<figure class="cmain" style="margin:0">${big}<figcaption>${m[2]}</figcaption></figure><div class="cthumbs">${c.media.map((x, j) => `<button type="button" data-m="${j}" aria-pressed="${j === mi}" aria-label="Mostrar: ${x[2]}"><img src="${x[0] === "v" ? VD+x[1] : IM+x[1]}.webp" alt="" loading="lazy">${x[0] === "v" ? `<i>${playIc.replace(/26/g,"14")}</i>` : ""}</button>`).join("")}</div>`;
+};
+const drawCat = () => {
+  tabsEl.innerHTML = CAT.map((c, i) => { const n = ALL.filter(a => a.c === c && a.q).length; return `<button role="tab" aria-selected="${i === tab}" data-t="${i}">${c.nome}${n ? ` <small>(${n})</small>` : ""}</button>`; }).join("");
+  const c = CAT[tab];
+  catp.innerHTML = `<div class="cmedia">${mediaHTML(c)}</div><div class="plist" role="tabpanel"><h3>${c.nome}</h3><p class="d">${c.desc}</p>${ALL.map((a, k) => a.c !== c ? "" : `<div class="prow${a.q ? " on" : ""}"><div><b>${a.nome}</b>${a.obs ? `<small>${a.obs}</small>` : ""}${a.img ? `<button type="button" class="seen" data-img="${a.img}" data-n="${a.nome}">Ver foto</button>` : ""}</div><div class="pr">${brl(a.min)} <small>a</small> ${brl(a.max)}</div><div class="qty"><button type="button" data-k="${k}" data-d="-1" aria-label="Menos ${a.nome}">−</button><output>${a.q}</output><button type="button" data-k="${k}" data-d="1" aria-label="Mais ${a.nome}">+</button></div></div>`).join("")}</div>`;
+  const cm = document.getElementById("cmp");
+  if (cm) cm.querySelector("input").addEventListener("input", e => cm.style.setProperty("--x", e.target.value + "%"));
+  sumUp();
+};
+const sel = () => ALL.filter(a => a.q);
+const tot = () => sel().reduce((t, a) => [t[0] + a.q * a.min, t[1] + a.q * a.max], [0, 0]);
+const sumUp = () => {
+  const s = sel(), n = s.reduce((t, a) => t + a.q, 0), [lo, hi] = tot();
+  document.getElementById("cCount").textContent = n ? `${n} ${n > 1 ? "itens marcados" : "item marcado"}` : "Nenhum item marcado";
+  document.getElementById("cSum").textContent = n ? `Estimativa: ${brl(lo)} a ${brl(hi)}` : "Toque no + para montar seu orçamento";
+  document.getElementById("items").innerHTML = n ? s.map(a => `<div>${a.q}x ${a.nome}</div>`).join("") + `<div class="tot">Estimativa: ${brl(lo)} a ${brl(hi)}</div><a href="#catalogo">Alterar itens na tabela de preços</a>` : `<div>Nenhum item marcado ainda.</div><a href="#catalogo">Escolher itens na tabela de preços</a>`;
+  prev.textContent = msg();
+};
+tabsEl.addEventListener("click", e => { const b = e.target.closest("button[data-t]"); if (!b) return; tab = +b.dataset.t; mi = 0; drawCat(); tabsEl.querySelector(`[data-t="${tab}"]`).focus(); });
+tabsEl.addEventListener("keydown", e => { if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return; tab = (tab + (e.key === "ArrowRight" ? 1 : -1) + CAT.length) % CAT.length; mi = 0; drawCat(); tabsEl.querySelector(`[data-t="${tab}"]`).focus(); });
+catp.addEventListener("click", e => {
+  const q = e.target.closest("button[data-k]");
+  if (q) { const a = ALL[+q.dataset.k]; a.q = Math.max(0, Math.min(20, a.q + +q.dataset.d)); err.textContent = ""; drawCat(); catp.querySelector(`button[data-k="${q.dataset.k}"][data-d="${q.dataset.d}"]`).focus(); return; }
+  const m = e.target.closest("button[data-m]");
+  if (m) { mi = +m.dataset.m; drawCat(); return; }
+  const v = e.target.closest("button[data-img]");
+  if (v) { const src = (v.dataset.img.includes("-") && /retratil|protegidas|puff/.test(v.dataset.img)) ? VD + v.dataset.img + ".webp" : IM + v.dataset.img + ".webp"; xtra.length = 0; xtra.push([src, v.dataset.n, ""]); show("x", 0); }
+});
+const prev = document.getElementById("prev"), err = document.getElementById("err");
+const val = id => document.getElementById(id).value.trim();
+const msg = () => {
+  const s = sel(), [lo, hi] = tot();
+  let m = `Olá, GS Clean! Gostaria de um orçamento.`;
+  if (val("nome")) m += `\nNome: ${val("nome")}`;
+  if (val("bairro")) m += `\nLocal: ${val("bairro")}`;
+  m += `\n\nItens:\n${s.length ? s.map(a => `• ${a.q}x ${a.nome} (${brl(a.min)} a ${brl(a.max)})`).join("\n") : "(ainda não escolhi)"}`;
+  if (s.length) m += `\nEstimativa pelo site: ${brl(lo)} a ${brl(hi)}`;
+  m += `\n\nPeríodo: ${val("periodo")}`;
+  if (val("obs")) m += `\nObs.: ${val("obs")}`;
+  return m;
+};
+["nome","bairro","periodo","obs"].forEach(id => document.getElementById(id).addEventListener("input", () => prev.textContent = msg()));
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  if (!sel().length) { err.textContent = "Escolha pelo menos um item na tabela de preços."; return; }
+  const a = document.getElementById("waOut");
+  a.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg())}`;
+  a.target = "_blank"; a.rel = "noopener";
+  a.click();
+  err.textContent = "Abrindo o WhatsApp com a sua mensagem…";
+});
+drawCat();
+}
+</script>
+</body>
+</html>
