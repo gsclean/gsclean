@@ -3,8 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GS Clean Estofados</title>
+<title>GS Clean</title>
 <meta name="claude:search" content="Site de uma empresa de higienização de estofados em Goiânia e região, em azul e verde. Tem tabela de preços por categoria (sofás, cadeiras, colchões, automotivo, aeronaves) com fotos, vídeos e comparador antes e depois, estimativa somada e envio do orçamento pelo WhatsApp, além de galeria, vídeos, passo a passo e dúvidas. Landing page de serviço de limpeza de sofá.">
+<meta name="description" content="Higienização de sofás, poltronas, colchões e impermeabilização em Goiânia e região. Veja a tabela de preços, fotos reais e peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#0b4fc4">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://gsclean.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="GS Clean">
+<meta property="og:title" content="GS Clean · Higienização de estofados em Goiânia">
+<meta property="og:description" content="Higienização de sofás, poltronas, colchões e impermeabilização em Goiânia e região. Veja a tabela de preços, fotos reais e peça seu orçamento pelo WhatsApp.">
+<meta property="og:url" content="https://gsclean.com.br/">
+<meta property="og:image" content="https://gsclean.com.br/assets/img/og-gsclean.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -41,7 +55,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .links{display:flex;gap:22px;flex-wrap:wrap}
 .links a{text-decoration:none;font-weight:600;opacity:.88}
 .links a:hover{opacity:1;color:var(--green)}
-nav .btn{min-height:42px;padding:0 18px}
+nav .btn{min-height:44px;padding:0 18px}
 .hero{background:radial-gradient(120% 90% at 80% 0%,#1d6cf0 0%,var(--blue) 45%,#073486 100%);color:#fff;padding-bottom:0;position:relative;overflow:hidden}
 .hero .wrap{display:grid;gap:28px}
 .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:end}
@@ -133,7 +147,7 @@ dialog::backdrop{background:rgba(3,14,40,.88)}
 :root[data-theme=dark] .prow .pr{color:#8fb6ff}
 .prow .pr small{display:inline;font-weight:600;color:var(--soft);font-size:13px}
 .prow.on{background:color-mix(in srgb,var(--green) 10%,transparent);margin-inline:-18px;padding-inline:18px}
-.prow .seen{display:inline-flex;align-items:center;gap:4px;margin-top:4px;border:0;background:none;padding:0;color:var(--greenInk);font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:24px}
+.prow .seen{display:inline-flex;align-items:center;gap:4px;margin-top:4px;border:0;background:none;padding:0;color:var(--greenInk);font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:44px;margin-block:-10px -12px}
 .cbar{position:sticky;bottom:12px;margin-right:72px;z-index:15;margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--bg);border-radius:20px;padding:12px 12px 12px 20px;box-shadow:0 10px 30px rgba(4,20,60,.3)}
 .cbar b{display:block;font-size:16px}
 .cbar span{font-size:14px;opacity:.8}
@@ -183,7 +197,7 @@ details p{padding-bottom:20px;color:var(--soft)}
 .qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
 .qgrid .lead{margin-top:16px}
 form{background:var(--bg);color:var(--ink);border-radius:26px;padding:clamp(20px,3vw,34px);display:grid;gap:18px}
-label{font-weight:700;font-size:15px;display:block;margin-bottom:8px}
+label,.lbl{font-weight:700;font-size:15px;display:block;margin-bottom:8px}
 input[type=text],select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
 textarea{min-height:90px;resize:vertical}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -192,17 +206,19 @@ textarea{min-height:90px;resize:vertical}
 .item.on{border-color:var(--green);background:color-mix(in srgb,var(--green) 12%,var(--card))}
 .item span{font-weight:600;font-size:15px}
 .qty{display:flex;align-items:center;gap:4px;flex:none}
-.qty button{width:36px;height:36px;border-radius:10px;border:0;background:var(--blue2);color:var(--ink);font:inherit;font-size:20px;font-weight:700;cursor:pointer}
+.qty button{width:44px;height:44px;border-radius:10px;border:0;background:var(--blue2);color:var(--ink);font:inherit;font-size:20px;font-weight:700;cursor:pointer}
 .qty output{width:22px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
 .preview{background:var(--blue2);border-radius:14px;padding:14px;font-size:14px;white-space:pre-wrap;color:var(--soft);max-height:160px;overflow:auto}
-.err{color:#d43a2f;font-weight:600;font-size:14px;min-height:1em}
+.err{color:light-dark(#c62f25,#ff8a80);font-weight:600;font-size:14px;min-height:1em}
+.err.ok{color:var(--greenInk)}
+.err a{color:inherit}
 footer{background:#061a3d;color:#c9d6ef}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px}
 footer h3{color:#fff;font-size:16px;margin-bottom:10px}
 footer a{display:block;text-decoration:none;padding:4px 0}
 footer a:hover{color:var(--green)}
 .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:14px}
-.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#1a9e4f;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s}
 .float:hover{transform:scale(1.08)}
 .float svg{width:32px;height:32px}
 .bub{animation:rise 6s linear infinite;opacity:0}
@@ -306,7 +322,7 @@ footer a:hover{color:var(--green)}
     <div class="tabs" id="tabs" role="tablist" aria-label="Categorias"></div>
     <div class="catp" id="catp"></div>
     <div class="cbar" id="cbar">
-      <div><b id="cCount">Nenhum item marcado</b><span id="cSum">Toque no + para montar seu orçamento</span></div>
+      <div aria-live="polite" aria-atomic="true"><b id="cCount">Nenhum item marcado</b><span id="cSum">Toque no + para montar seu orçamento</span></div>
       <a class="btn wa" href="#orcamento"><svg><use href="#wa"/></svg>Continuar orçamento</a>
     </div>
   </div>
@@ -319,7 +335,7 @@ footer a:hover{color:var(--green)}
       <p>Vídeos reais dos nossos atendimentos: extração, remoção de manchas e impermeabilização. Toque para assistir.</p>
     </div>
     <div class="vids" id="vids"></div>
-    <a class="btn ghost more" href="https://www.instagram.com/clean__estofadoss/reels/" target="_blank" rel="noopener">Ver todos os vídeos no Instagram</a>
+    <a class="btn ghost more" href="https://www.instagram.com/gs_cleann/reels/" target="_blank" rel="noopener">Ver todos os vídeos no Instagram</a>
   </div>
 </section>
 
@@ -374,11 +390,11 @@ footer a:hover{color:var(--green)}
         <cite>@joicedocarmooficial, no Instagram</cite>
       </figure>
       <figure class="q" style="margin:0">
-        <blockquote>“Obrigada @clean__estofadoss pelo ótimo trabalho!”</blockquote>
+        <blockquote>“Obrigada @gs_cleann pelo ótimo trabalho!”</blockquote>
         <cite>@docelardagih_, no Instagram</cite>
       </figure>
     </div>
-    <p class="note">Veja mais feedbacks e vídeos de antes e depois nos destaques do <a href="https://www.instagram.com/clean__estofadoss/">@clean__estofadoss</a>.</p>
+    <p class="note">Veja mais feedbacks e vídeos de antes e depois nos destaques do <a href="https://www.instagram.com/gs_cleann/">@gs_cleann</a>.</p>
   </div>
 </section>
 
@@ -404,8 +420,8 @@ footer a:hover{color:var(--green)}
     </div>
     <form id="form" novalidate>
       <div>
-        <label>O que vamos limpar?</label>
-        <div class="sumbox" id="items"></div>
+        <p class="lbl" id="itemsLbl">O que vamos limpar?</p>
+        <div class="sumbox" id="items" role="group" aria-labelledby="itemsLbl"></div>
       </div>
       <div class="two">
         <div><label for="nome">Seu nome</label><input type="text" id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></div>
@@ -415,7 +431,7 @@ footer a:hover{color:var(--green)}
         <div><label for="periodo">Melhor período</label><select id="periodo"><option>Qualquer horário</option><option>Manhã</option><option>Tarde</option><option>Sábado</option></select></div>
         <div><label for="obs">Observações</label><input type="text" id="obs" placeholder="Manchas, pet, odor..."></div>
       </div>
-      <div><label>Mensagem que será enviada</label><div class="preview" id="prev"></div></div>
+      <div><p class="lbl" id="prevLbl">Mensagem que será enviada</p><div class="preview" id="prev" role="region" aria-labelledby="prevLbl" tabindex="0"></div></div>
       <p class="err" id="err" role="status"></p>
       <button class="btn wa" type="submit" style="justify-self:start"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
       <a id="waOut" href="#" hidden>Abrir WhatsApp</a>
@@ -433,12 +449,12 @@ footer a:hover{color:var(--green)}
       <h3>Contato</h3>
       <a href="https://wa.me/5562993069041">WhatsApp (62) 99306-9041</a>
       <a href="https://wa.me/message/T3OWSFD53VO7B1">Faça seu orçamento</a>
-      <a href="/link-na-bio.html">Link na bio</a>
+      <a href="/bio/">Link na bio</a>
     </div>
     <div>
       <h3>Redes</h3>
-      <a href="https://www.instagram.com/clean__estofadoss/">Instagram @clean__estofadoss</a>
-      <a href="https://www.facebook.com/1077027275491273">Facebook Clean higienização de estofados</a>
+      <a href="https://www.instagram.com/gs_cleann/">Instagram @gs_cleann</a>
+      <a href="https://www.facebook.com/1077027275491273">Facebook GS Clean</a>
     </div>
   </div>
   <div class="wrap copy">© 2026 GS Clean · Higienização de Estofados</div>
@@ -451,7 +467,7 @@ footer a:hover{color:var(--green)}
     <div id="dBody"></div>
     <div class="row">
       <button class="nav" id="dPrev" aria-label="Anterior">‹</button>
-      <a id="dLink" href="https://www.instagram.com/clean__estofadoss/" target="_blank" rel="noopener">Ver no Instagram</a>
+      <a id="dLink" href="https://www.instagram.com/gs_cleann/" target="_blank" rel="noopener">Ver no Instagram</a>
       <button id="dClose">Fechar</button>
       <button class="nav" id="dNext" aria-label="Próximo">›</button>
     </div>
@@ -461,6 +477,7 @@ footer a:hover{color:var(--green)}
 <script>
 {
 const PHONE = "5562993069041";
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const svcs = [
   ["Sofás", "Retráteis, reclináveis, de canto e tradicionais. Limpeza profunda de assento, encosto e almofadas.", '<path d="M5 22v-7a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v7" fill="none" stroke="#0b4fc4" stroke-width="2.4"/><rect x="2" y="18" width="30" height="8" rx="3" fill="#0b4fc4"/><path d="M7 26v3M27 26v3" stroke="#0b4fc4" stroke-width="2.4"/>'],
   ["Poltronas e cadeiras", "Poltronas, puffs e cadeiras estofadas de jantar ou escritório.", '<path d="M9 18V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v9" fill="none" stroke="#0b4fc4" stroke-width="2.4"/><rect x="6" y="16" width="22" height="8" rx="3" fill="#0b4fc4"/><path d="M9 24v5M25 24v5" stroke="#0b4fc4" stroke-width="2.4"/>'],
@@ -472,8 +489,8 @@ const svcs = [
 document.getElementById("svcGrid").innerHTML = svcs.map(s => `<article class="svc"><div class="ico"><svg viewBox="0 0 34 34">${s[2]}</svg></div><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join("");
 
 
-const IG = "https://www.instagram.com/clean__estofadoss/reel/";
-const PROF = "https://www.instagram.com/clean__estofadoss/";
+const IG = "https://www.instagram.com/reel/";
+const PROF = "https://www.instagram.com/gs_cleann/";
 const IM = "assets/img/catalogo/", VD = "assets/video/";
 const photos = [
   [IM+"equipe-sofa.webp","Sofá na casa do cliente",""],[IM+"sofa-limpeza.webp","Antes e depois",""],[IM+"colchao-depois.webp","Colchão higienizado",""],[IM+"carpete-escritorio.webp","Carpete corporativo",""],
@@ -535,7 +552,7 @@ const mediaHTML = c => {
   if (c.cmp) return `<div class="cmp" id="cmp" style="--x:50%"><img src="${IM+c.cmp[1]}.webp" alt="Colchão depois da higienização"><img class="bef" src="${IM+c.cmp[0]}.webp" alt="Colchão antes da higienização"><span class="ln"></span><span class="t a">Antes</span><span class="t d">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do colchão"></div>`;
   if (!c.media) return `<div class="cicon">${ICS[c.icon]}<h3>${c.nome}</h3><p>${c.desc} Peça fotos de trabalhos anteriores pelo WhatsApp.</p></div>`;
   const m = c.media[mi];
-  const big = m[0] === "v" ? `<video src="${VD+m[1]}.mp4" poster="${VD+m[1]}.webp" autoplay muted loop playsinline aria-label="${m[2]}"></video>` : `<img src="${IM+m[1]}.webp" alt="${m[2]}">`;
+  const big = m[0] === "v" ? `<video src="${VD+m[1]}.mp4" poster="${VD+m[1]}.webp" ${RM ? "controls preload=\"none\"" : "autoplay"} muted loop playsinline aria-label="${m[2]}"></video>` : `<img src="${IM+m[1]}.webp" alt="${m[2]}">`;
   return `<figure class="cmain" style="margin:0">${big}<figcaption>${m[2]}</figcaption></figure><div class="cthumbs">${c.media.map((x, j) => `<button type="button" data-m="${j}" aria-pressed="${j === mi}" aria-label="Mostrar: ${x[2]}"><img src="${x[0] === "v" ? VD+x[1] : IM+x[1]}.webp" alt="" loading="lazy">${x[0] === "v" ? `<i>${playIc.replace(/26/g,"14")}</i>` : ""}</button>`).join("")}</div>`;
 };
 const drawCat = () => {
@@ -559,7 +576,7 @@ tabsEl.addEventListener("click", e => { const b = e.target.closest("button[data-
 tabsEl.addEventListener("keydown", e => { if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return; tab = (tab + (e.key === "ArrowRight" ? 1 : -1) + CAT.length) % CAT.length; mi = 0; drawCat(); tabsEl.querySelector(`[data-t="${tab}"]`).focus(); });
 catp.addEventListener("click", e => {
   const q = e.target.closest("button[data-k]");
-  if (q) { const a = ALL[+q.dataset.k]; a.q = Math.max(0, Math.min(20, a.q + +q.dataset.d)); err.textContent = ""; drawCat(); catp.querySelector(`button[data-k="${q.dataset.k}"][data-d="${q.dataset.d}"]`).focus(); return; }
+  if (q) { const a = ALL[+q.dataset.k]; a.q = Math.max(0, Math.min(20, a.q + +q.dataset.d)); err.textContent = ""; err.className = "err"; drawCat(); catp.querySelector(`button[data-k="${q.dataset.k}"][data-d="${q.dataset.d}"]`).focus(); return; }
   const m = e.target.closest("button[data-m]");
   if (m) { mi = +m.dataset.m; drawCat(); return; }
   const v = e.target.closest("button[data-img]");
@@ -581,12 +598,12 @@ const msg = () => {
 ["nome","bairro","periodo","obs"].forEach(id => document.getElementById(id).addEventListener("input", () => prev.textContent = msg()));
 document.getElementById("form").addEventListener("submit", e => {
   e.preventDefault();
-  if (!sel().length) { err.textContent = "Escolha pelo menos um item na tabela de preços."; return; }
+  if (!sel().length) { err.className = "err"; err.innerHTML = 'Escolha pelo menos um item. <a href="#catalogo">Abrir a tabela de preços</a> e toque no + do que precisa limpar.'; return; }
   const a = document.getElementById("waOut");
   a.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg())}`;
   a.target = "_blank"; a.rel = "noopener";
   a.click();
-  err.textContent = "Abrindo o WhatsApp com a sua mensagem…";
+  err.className = "err ok"; err.textContent = "Abrindo o WhatsApp com a sua mensagem…";
 });
 drawCat();
 }

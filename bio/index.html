@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GS Clean</title>
+<meta name="claude:search" content="Mini site de link na bio de uma empresa de higienização de estofados em Goiânia e região. O visitante toca em cartões que abrem o WhatsApp o site completo ou a tabela de preços com a mensagem pronta para cada serviço e vê uma galeria de fotos dos trabalhos. Visual azul e verde, coluna única no estilo Linktree.">
+<meta name="description" content="GS Clean: higienização de estofados em Goiânia e região. Peça seu orçamento pelo WhatsApp, veja a tabela de preços e fotos dos atendimentos.">
+<meta name="theme-color" content="#0b4fc4">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://gsclean.com.br/bio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="GS Clean">
+<meta property="og:title" content="GS Clean · Orçamento pelo WhatsApp">
+<meta property="og:description" content="GS Clean: higienização de estofados em Goiânia e região. Peça seu orçamento pelo WhatsApp, veja a tabela de preços e fotos dos atendimentos.">
+<meta property="og:url" content="https://gsclean.com.br/bio/">
+<meta property="og:image" content="https://gsclean.com.br/assets/img/og-gsclean.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE simples e acolhedor, feito para o celular
+   IDEA o cartão de visita da empresa virado link na bio: uniforme azul, logo verde, espuma
+   PICTURE foto do Gustavo com a extratora no topo e galeria real dos serviços abaixo dos cards
+   COLOUR azul do uniforme #0b4fc4 em campo inteiro, verde do logo #6cc24a para ações, branco nos cards
+   TYPE Plus Jakarta Sans 800 + 600
+   LAYOUT uma coluna de até 480px centralizada; no computador o campo azul envolve tudo */
+:root{--blue:#0b4fc4;--deep:#062c78;--green:#6cc24a;--ink:#0c1f3d;--soft:#51617d;--card:#ffffff;--line:#e3eaf5;color-scheme:light}
+:root[data-theme=dark]{--card:#0f2547;--ink:#eaf0fb;--soft:#a9b8d4;--line:#21406f;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--card:#0f2547;--ink:#eaf0fb;--soft:#a9b8d4;--line:#21406f;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep)}
+body{margin:0;min-height:100vh;color:#fff;font:16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;background:radial-gradient(120% 60% at 50% 0%,#2b7bf5 0%,var(--blue) 40%,var(--deep) 100%) fixed;overflow-x:clip}
+a{color:inherit}
+main{max-width:480px;margin:0 auto;padding:36px max(16px,4vw) 48px;position:relative}
+.bubbles{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.bubbles i{position:absolute;bottom:-40px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.5),rgba(255,255,255,.05) 60%);animation:up linear infinite}
+@keyframes up{to{transform:translateY(-115vh)}}
+@media(prefers-reduced-motion:reduce){.bubbles{display:none}.card{transition:none}}
+main>*{position:relative;z-index:1}
+.prof{display:grid;justify-items:center;text-align:center;gap:10px}
+.av{width:116px;height:116px;border-radius:50%;padding:4px;background:conic-gradient(var(--green),#b6f08f,var(--green))}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--deep)}
+h1{margin:6px 0 0;font-size:28px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+h1 b{color:var(--green)}
+.handle{opacity:.8;font-weight:600;font-size:15px;margin-top:-6px}
+.bio{color:#dbe6ff;font-size:15px;max-width:34ch;margin:0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.chips span{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}
+.socials{display:flex;gap:10px;justify-content:center}
+.socials a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);transition:background .15s}
+.socials a:hover{background:rgba(255,255,255,.26)}
+.socials svg{width:22px;height:22px}
+.cards{display:grid;gap:12px;margin-top:28px}
+.card{display:grid;grid-template-columns:52px minmax(0,1fr) 24px;align-items:center;gap:14px;padding:12px 16px 12px 12px;border-radius:20px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:0 6px 20px rgba(2,18,56,.22);transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card:active{transform:scale(.98)}
+.card:focus-visible,.socials a:focus-visible,.ph:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.card .ic{width:52px;height:52px;border-radius:14px;background:color-mix(in srgb,var(--blue) 12%,var(--card));display:grid;place-items:center;color:var(--blue)}
+:root[data-theme=dark] .card:not(.site):not(.main) .ic{color:#8fb6ff}
+.card .ic svg{width:30px;height:30px}
+.card b{display:block;font-size:16px;line-height:1.25}
+.card small{display:block;color:var(--soft);font-size:13px;font-weight:500}
+.card .go{color:#25a244}
+.card.main{background:var(--green);color:#0b2a07;padding-block:16px}
+.card.main .ic{background:#0b2a07;color:var(--green)}
+.card.main small{color:#1f4a12}
+.card.main .go{color:#0b2a07}
+.card.site{background:#fff0;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.card.site .ic{background:rgba(255,255,255,.16);color:#fff}
+.card.site small{color:#cfdcf7}
+.card.site .go{color:var(--green)}
+.card.site:hover{background:rgba(255,255,255,.08)}
+h2{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:40px 0 4px}
+.sub{color:#cfdcf7;font-size:14px;margin:0 0 14px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ph{position:relative;border:0;padding:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#0a2a66;aspect-ratio:4/5;display:block;width:100%}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.ph:hover img{transform:scale(1.04)}
+.ph span{position:absolute;left:8px;bottom:8px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(6,44,120,.82);color:#fff}
+.more{display:flex;justify-content:center;gap:8px;align-items:center;margin-top:14px;min-height:48px;border-radius:999px;border:2px solid rgba(255,255,255,.4);text-decoration:none;font-weight:700}
+.more:hover{background:rgba(255,255,255,.1)}
+.quote{margin:28px 0 0;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:20px}
+.quote p{margin:0 0 8px;font-weight:600}
+.quote cite{font-style:normal;font-size:14px;color:var(--green);font-weight:700}
+footer{text-align:center;color:#b9c9ea;font-size:13px;margin-top:32px}
+footer p{margin:4px 0}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,440px);width:100%}
+dialog::backdrop{background:rgba(3,14,40,.86)}
+.lb{display:grid;gap:10px}
+.lb img{width:100%;border-radius:18px;display:block}
+.lb .row{display:flex;gap:8px}
+.lb button,.lb a{flex:1;min-height:48px;border-radius:999px;border:0;font:inherit;font-weight:700;cursor:pointer;display:grid;place-items:center;text-decoration:none}
+.lb a{background:var(--green);color:#0b2a07}
+.lb button{background:#fff;color:var(--ink)}
+.lb .nav{flex:0 0 48px;font-size:22px}
+</style>
+</head>
+<body>
+<div class="bubbles" id="bub" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.6S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<main>
+  <section class="prof">
+    <div class="av"><img src="../assets/img/avatar-bio.webp" width="108" height="108" fetchpriority="high" alt="Profissional da GS Clean com a extratora"></div>
+    <h1>GS <b>Clean</b></h1>
+    <div class="handle">@gs_cleann</div>
+    <p class="bio">Higienização premium de estofados e vidros. Atendemos no seu endereço em Goiânia e região.</p>
+    <div class="chips"><span>Sofás</span><span>Poltronas</span><span>Colchões</span><span>Impermeabilização</span><span>Vidros</span></div>
+    <div class="socials">
+      <a href="https://www.instagram.com/gs_cleann/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="https://wa.me/message/T3OWSFD53VO7B1" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+      <a href="https://www.facebook.com/1077027275491273" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.2V8H8v3.2h2.5V22H14V11.2h2.7L17 8z"/></svg></a>
+    </div>
+  </section>
+
+  <nav class="cards" id="cards" aria-label="Fale com a GS Clean pelo WhatsApp"></nav>
+
+  <section aria-labelledby="gt">
+    <h2 id="gt">Nossos serviços</h2>
+    <p class="sub">Fotos reais dos atendimentos. Toque para ampliar.</p>
+    <div class="gal" id="gal"></div>
+    <a class="more" href="https://www.instagram.com/gs_cleann/">Ver mais no Instagram <svg width="18" height="18"><use href="#arr"/></svg></a>
+  </section>
+
+  <figure class="quote">
+    <p>“Atendimento excelente, profissionais pontuais, organizados, cuidadosos e um serviço feito com muito capricho.”</p>
+    <cite>@joicedocarmooficial, cliente</cite>
+  </figure>
+
+  <footer>
+    <p>GS Clean · Higienização de Estofados</p>
+    <p>Goiânia &amp; região · WhatsApp (62) 99306-9041</p>
+  </footer>
+</main>
+
+<dialog id="dlg" aria-label="Foto ampliada">
+  <div class="lb">
+    <img id="dImg" alt="">
+    <div class="row">
+      <button class="nav" id="prev" aria-label="Foto anterior">‹</button>
+      <a id="dLink" href="https://www.instagram.com/gs_cleann/">Ver no Instagram</a>
+      <button id="close">Fechar</button>
+      <button class="nav" id="next" aria-label="Próxima foto">›</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+const PHONE = "5562993069041";
+const wa = t => `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+const ic = {
+  chat:'<svg><use href="#wa"/></svg>',
+  sofa:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 15v-4a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v4"/><path d="M3 16a2.5 2.5 0 0 1 5 0v3h16v-3a2.5 2.5 0 0 1 5 0v8H3z"/><path d="M7 24v3M25 24v3"/></svg>',
+  chair:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M9 17V8a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v9"/><rect x="6" y="15" width="20" height="7" rx="3"/><path d="M9 22v6M23 22v6"/></svg>',
+  bed:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="11" width="26" height="12" rx="4"/><path d="M8 15.5h3M14.5 15.5h3M21 15.5h3M8 19h3M14.5 19h3M21 19h3" stroke-linecap="round"/></svg>',
+  drop:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M16 4c5 6 8 10.5 8 14.5a8 8 0 0 1-16 0C8 14.5 11 10 16 4z"/><path d="M12.5 19a3.5 3.5 0 0 0 3.5 3.5" stroke-linecap="round"/></svg>',
+  win:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="4" width="22" height="24" rx="2"/><path d="M16 4v24M5 16h22"/><path d="M9 11l3-3M20 24l3-3" stroke-linecap="round"/></svg>'
+};
+const cards = [
+  ["main","chat","Fazer orçamento grátis","Resposta rápida pelo WhatsApp","Olá, GS Clean! Vim pelo Instagram e gostaria de um orçamento."],
+  ["","sofa","Higienizar meu sofá","Retrátil, de canto, 2 ou 3 lugares","Olá! Quero um orçamento para higienizar meu sofá. Vou mandar as fotos e as medidas."],
+  ["","chair","Poltronas e cadeiras","Poltronas, puffs e cadeiras estofadas","Olá! Quero um orçamento para limpar poltronas/cadeiras estofadas."],
+  ["","bed","Colchões","Ácaros, suor e odores fora","Olá! Quero um orçamento para higienizar colchão."],
+  ["","drop","Impermeabilização","Proteção contra líquidos no tecido","Olá! Quero saber sobre a impermeabilização de estofados."],
+  ["","win","Limpeza de vidros","Janelas e vidros sem marcas","Olá! Quero um orçamento para limpeza de vidros."]
+];
+const siteCard = `<a class="card site" href="/"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="5" width="26" height="20" rx="3"/><path d="M3 11h26M11 29h10M16 25v4"/><circle cx="7" cy="8" r=".6" fill="currentColor"/><circle cx="10" cy="8" r=".6" fill="currentColor"/></svg></span><span><b>Conheça nosso site</b><small>Serviços, fotos, vídeos e orçamento</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a><a class="card site" href="/#catalogo"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M4 16V5a1 1 0 0 1 1-1h11l12 12-12 12z"/><circle cx="10" cy="10" r="2.2"/></svg></span><span><b>Tabela de preços</b><small>Valores por peça e estimativa na hora</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a>`;
+document.getElementById("cards").innerHTML = cards.map(c => `<a class="card ${c[0]}" href="${wa(c[4])}" target="_blank" rel="noopener"><span class="ic">${ic[c[1]]}</span><span><b>${c[2]}</b><small>${c[3]}</small></span><svg class="go" width="22" height="22"><use href="#arr"/></svg></a>` + (c[0] === "main" ? siteCard : "")).join("");
+
+const gal = [
+  ["g4","Poltrona","DfRiyAWMnXi"],["g6","Extração","DfDdTMEM4ke"],
+  ["g3","Impermeabilização","DfVo3uPsl7T"],["g5","Cadeira estofada","DfQt6K0sv78"],
+  ["g2","Carpete","DfWDIbTMynp"],["g7","Tapete","DfA7H9ws8tw"],
+  ["g0","Sofá","Dgq9lmpstks"],["g1","Equipamento","Dfm4-c3s-90"]
+];
+const src = k => `../assets/img/${k}.webp`;
+document.getElementById("gal").innerHTML = gal.map((g, i) => `<button class="ph" data-i="${i}" aria-label="Ampliar foto: ${g[1]}"><img src="${src(g[0])}" alt="${g[1]} higienizado pela GS Clean" loading="lazy"><span>${g[1]}</span></button>`).join("");
+
+const dlg = document.getElementById("dlg"), dImg = document.getElementById("dImg"), dLink = document.getElementById("dLink");
+let cur = 0;
+const open = i => {
+  cur = (i + gal.length) % gal.length;
+  const g = gal[cur];
+  dImg.src = src(g[0]); dImg.alt = g[1];
+  dLink.href = `https://www.instagram.com/reel/${g[2]}/`;
+  if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); } }
+};
+document.getElementById("gal").addEventListener("click", e => { const b = e.target.closest(".ph"); if (b) open(+b.dataset.i); });
+document.getElementById("close").onclick = () => dlg.close();
+document.getElementById("prev").onclick = () => open(cur - 1);
+document.getElementById("next").onclick = () => open(cur + 1);
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener("keydown", e => { if (e.key === "ArrowLeft") open(cur - 1); if (e.key === "ArrowRight") open(cur + 1); });
+
+const bub = document.getElementById("bub");
+let s = 7;
+const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+bub.innerHTML = Array.from({length: 14}, () => { const z = 8 + rnd() * 34; return `<i style="left:${rnd()*100}%;width:${z}px;height:${z}px;animation-duration:${12 + rnd()*14}s;animation-delay:-${rnd()*20}s"></i>`; }).join("");
+}
+</script>
+</body>
+</html>
